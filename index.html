@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>More Videos</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="video-list.css">
+</head>
+<body>
+<header>● More Videos</header>
+<div id="videoList" class="video-list"></div>
+<script src="videos.js"></script>
+<script>
+const list=document.getElementById('videoList');
+videos.forEach((video,index)=>{
+list.innerHTML+=`
+<a class="video-card" href="${video.url}" target="_blank" rel="noopener noreferrer">
+<img src="${video.thumbnail}" alt="${video.title}">
+<div class="video-info">
+<h3>${video.title}</h3>
+<p>Video #${index+1}</p>
+</div>
+</a>`;
+});
+</script>
+</body>
+</html>
